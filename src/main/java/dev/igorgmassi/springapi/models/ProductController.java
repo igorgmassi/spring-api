@@ -31,4 +31,10 @@ public class ProductController {
     public Product getProduct(@PathVariable("id") String id){
         return productRepository.getReferenceById(id);
     }
+
+    @DeleteMapping("{id}")
+    public void delete (@PathVariable("id") String id){
+        productRepository.deleteById(id);
+    }
+
 }
